@@ -1,262 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gabriella Brown | Finance and Analytics Portfolio</title>
-    <style>
-        :root {
-            --primary: #0F2027;
-            --secondary: #203A43;
-            --accent: #D4AF37;
-            --text-dark: #333333;
-            --text-light: #FFFFFF;
-            --bg-light: #F8F9FA;
-            --done: #1E7B4F;
-            --progress: #B7791F;
-            --planned: #6B7280;
-        }
-
-        * { box-sizing: border-box; }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            margin: 0;
-            padding: 0;
-            color: var(--text-dark);
-            background-color: var(--bg-light);
-            line-height: 1.6;
-        }
-
-        header {
-            background: linear-gradient(to right, var(--primary), var(--secondary));
-            color: var(--text-light);
-            padding: 60px 20px;
-            text-align: center;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 2.4rem;
-            letter-spacing: 1px;
-        }
-
-        header p {
-            margin: 10px 0 0 0;
-            font-size: 1.15rem;
-            color: #CCCCCC;
-        }
-
-        header a {
-            display: inline-block;
-            margin-top: 18px;
-            color: var(--accent);
-            text-decoration: none;
-            border: 1px solid var(--accent);
-            padding: 6px 16px;
-            border-radius: 20px;
-            font-size: 0.95rem;
-        }
-
-        .container {
-            max-width: 1100px;
-            margin: 40px auto;
-            padding: 0 20px;
-        }
-
-        .about-section {
-            background: white;
-            padding: 30px;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-            margin-bottom: 40px;
-        }
-
-        .section-title {
-            color: var(--primary);
-            border-bottom: 2px solid var(--accent);
-            padding-bottom: 8px;
-            margin-top: 0;
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 25px;
-            margin-bottom: 40px;
-        }
-
-        .card {
-            background: white;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-            overflow: hidden;
-            border-top: 4px solid var(--primary);
-        }
-
-        .card.planned {
-            border-top-color: var(--planned);
-            opacity: 0.85;
-        }
-
-        .card-content { padding: 20px; }
-
-        .card-title {
-            color: var(--primary);
-            margin: 8px 0;
-            font-size: 1.25rem;
-        }
-
-        .tag {
-            display: inline-block;
-            background-color: #E2E8F0;
-            color: var(--secondary);
-            padding: 3px 10px;
-            border-radius: 12px;
-            font-size: 0.8rem;
-            font-weight: bold;
-            margin-right: 5px;
-            margin-bottom: 6px;
-        }
-
-        .status {
-            display: inline-block;
-            color: white;
-            padding: 3px 10px;
-            border-radius: 12px;
-            font-size: 0.78rem;
-            font-weight: bold;
-            margin-bottom: 6px;
-        }
-
-        .status.done { background: var(--done); }
-        .status.progress { background: var(--progress); }
-        .status.planned { background: var(--planned); }
-
-        .note {
-            font-size: 0.85rem;
-            color: #666;
-            font-style: italic;
-        }
-
-        .two-col {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 25px;
-            margin-bottom: 40px;
-        }
-
-        .panel {
-            background: white;
-            padding: 24px 28px;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-        }
-
-        .panel h3 { margin-top: 0; color: var(--primary); }
-        .panel ul { padding-left: 20px; margin: 0; }
-
-        footer {
-            background-color: var(--primary);
-            color: var(--text-light);
-            text-align: center;
-            padding: 20px;
-            margin-top: 60px;
-            font-size: 0.9rem;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gabriella Brown | Finance Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#6B1A2C;--cream:#DECAAE;--paper:#FAF6F0;--blue:#1490CB;--text:#33262A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:400 15px/1.7 Montserrat,Arial,sans-serif}
+h1,h2,h3,.logo,.tagline{font-family:'Cormorant Garamond',Georgia,serif;color:var(--wine)}
+header{position:relative;overflow:hidden;background:var(--cream);text-align:center;padding:40px 20px 70px;border-bottom:8px solid var(--wine)}
+.castle{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:760px;opacity:.18}
+.hero{position:relative}
+.logo{font-size:68px;font-style:italic;line-height:1}
+.logo span{position:relative;top:12px;margin-left:-12px}
+h1{font-size:clamp(34px,8vw,64px);margin:28px 0 8px;line-height:1.1}
+.tagline{font-size:25px;font-style:italic;margin:0}
+.tagline b{color:var(--blue);font-size:1.5em;font-weight:500}
+.btn{display:inline-block;margin:22px 5px 0;padding:9px 24px;border:1px solid var(--wine);border-radius:30px;background:var(--wine);color:var(--paper);text-decoration:none}
+.btn.alt{background:var(--cream);color:var(--wine)}
+main{max-width:880px;margin:auto;padding:10px 20px 40px}
+h2{font-size:32px;margin:40px 0 16px;border-bottom:1px solid var(--wine);padding-bottom:4px}
+h3{font-size:23px;margin:0 0 6px;line-height:1.25}
+.card{background:#fff;border:1px solid var(--cream);border-left:4px solid var(--wine);border-radius:8px;padding:20px;margin-bottom:16px}
+.card p{margin:6px 0}
+.meta{font-size:13px;font-weight:600;color:var(--wine)}
+ul{margin:6px 0;padding-left:20px}
+footer{background:var(--wine);color:var(--cream);text-align:center;padding:20px;font-size:13px}
+</style>
 </head>
 <body>
 
-    <header>
-        <h1>Gabriella Brown</h1>
-        <p>Accounting graduate building a career in financial analysis and analytics</p>
-        <a href="https://linkedin.com/in/gabriellabrown-finance">LinkedIn</a>
-    </header>
+<header>
+<svg class="castle" viewBox="0 0 800 300" fill="none" stroke="#6B1A2C" stroke-width="3" aria-hidden="true">
+<path d="M20 300V130h25v20h25v-20h25v20h25v-20h25v170M145 190h40v-20h40v20h40v-20h30v20M295 300V100l35-75 35 75v200M365 130L400 85l35 45M435 300V100l35-75 35 75v200M505 190h30v-20h40v20h40v-20h40v20M655 300V130h25v20h25v-20h25v20h25v-20h25v170M355 300v-65q10-35 45-55 35 20 45 55v65M60 240v-40q20-30 40 0v40zM700 240v-40q20-30 40 0v40zM315 180v-45q15-30 30 0v45zM455 180v-45q15-30 30 0v45z"/>
+<circle cx="400" cy="150" r="20"/>
+</svg>
+<div class="hero">
+<div class="logo">G<span>B</span></div>
+<h1>Gabriella Brown</h1>
+<p class="tagline">Accounting roots, finance <b>focus</b></p>
+<a class="btn" href="https://linkedin.com/in/gabriellabrown-finance">LinkedIn</a>
+<a class="btn alt" href="mailto:gabpearlbrown@gmail.com">Email Me</a>
+</div>
+</header>
 
-    <div class="container">
+<main>
+<h2>About</h2>
+<p>Accounting graduate with experience across consulting, government and utility settings, including reconciliations, ledger work and financial reporting. My main interest is corporate finance, particularly financial analysis, M&amp;A, investment banking and private equity. I bring strong Excel skills and fluency with AI tools, including Claude and Gemini, applied to finance and automation. I'm currently pursuing CFI's FMVA® and building practical accounting and analytical skills.</p>
 
-        <section class="about-section">
-            <h2 class="section-title">Professional Profile</h2>
-            <p><strong>BSc Accounting (Second Class Upper)</strong> graduate with hands-on experience in reconciliations, general ledger work and financial reporting across consulting, government and utility settings. I am building skills in Excel modelling, reporting dashboards and basic automation, with a focus on <strong>corporate finance and FP&amp;A</strong>. This page shows what I have built, what I am working on, and what I am learning next.</p>
-        </section>
+<h2>Selected Work</h2>
+<div class="card">
+<h3>Automated Financial Tracking Dashboard</h3>
+<div class="meta">Excel · VBA &amp; Macros · Python · AI</div>
+<p>Designed a client's financial tracking workbook and delivered its automated dashboard overnight. Applied AI-generated Python and VBA code, testing and refining the implementation in Excel. Verified dashboard totals against source records.</p>
+</div>
+<div class="card">
+<h3>Business Analytics Template: Revenue, Collections and Engagements</h3>
+<div class="meta">Excel · Business Analytics</div>
+<p>Created an Excel template to track billed and collected revenue, revenue by client, invoice status, and engagement completion and payment. Scheduled for use from 2027.</p>
+</div>
 
-        <h2 class="section-title">Projects</h2>
+<h2>Experience</h2>
+<div class="card">
+<h3>Barex Consult Limited</h3>
+<div class="meta">Accounts and Admin Officer · Apr 2026 – Present<br>Administrative Officer (Part-time) · Jan 2025 – Mar 2026</div>
+<p>Expense reconciliations, general ledger entries, audit-ready reporting, client documentation and executive presentations.</p>
+</div>
+<div class="card">
+<h3>Nigerian Navy Headquarters</h3>
+<div class="meta">Finance and Administration Corps Member (NYSC) · Apr 2025 – Apr 2026</div>
+<p>Supported financial record keeping, reconciliations, internal reviews and administrative coordination.</p>
+</div>
+<div class="card">
+<h3>Eko Electricity Distribution Company</h3>
+<div class="meta">Finance Intern · 2023</div>
+<p>Worked on collections and bank reconciliations, tax computations, trial balance consolidation and Excel pivot-table revenue analysis.</p>
+</div>
 
-        <div class="grid">
-            <div class="card">
-                <div class="card-content">
-                    <span class="status done">Completed</span><br>
-                    <span class="tag">Excel</span>
-                    <span class="tag">Python (basic)</span>
-                    <h3 class="card-title">Financial Tracking Workbook with Automated Dashboard</h3>
-                    <p>Designed the Excel tracking sheets for a client's finances and, when the dashboard became a challenge under a deadline, wrote and tested a Python script to produce it. I edited and tested each step myself to understand how it worked.</p>
-                </div>
-            </div>
+<h2>Skills</h2>
+<div class="card">
+<h3>Artificial Intelligence in Finance and Automation</h3>
+<ul>
+<li>AI fluency: Claude and Gemini</li>
+<li>Prompting and iterative refinement</li>
+<li>AI-enabled Excel automation using VBA and macros</li>
+<li>Implementation, testing and refinement of AI-generated Python and VBA code</li>
+</ul>
+</div>
+<div class="card">
+<h3>Finance, Accounting and Tools</h3>
+<ul>
+<li>Excel: pivot tables, consolidation, dashboards, VBA and macros</li>
+<li>General ledger, bank reconciliation and financial reporting</li>
+<li>Power BI (upskilling) and SQL (fundamentals)</li>
+<li>Tally Prime, QuickBooks and Sage</li>
+</ul>
+</div>
 
-            <div class="card">
-                <div class="card-content">
-                    <span class="status progress">In progress</span><br>
-                    <span class="tag">Excel</span>
-                    <span class="tag">Business Analytics</span>
-                    <h3 class="card-title">Business Analytics Overview: Revenue, Collections and Engagements</h3>
-                    <p>An Excel dashboard that tracks monthly billed vs collected revenue, revenue by client, paid vs overdue invoices, and whether engagements were completed and paid in full. Currently being loaded with real records; an anonymised version will be published here.</p>
-                </div>
-            </div>
-        </div>
+<h2>Education and Learning</h2>
+<div class="card">
+<h3>B.Sc. Accounting</h3>
+<p>Benson Idahosa University · Second Class Upper · 2024</p>
+<p>ICAN Student Member</p>
+</div>
+<div class="card">
+<h3>In Progress</h3>
+<ul>
+<li>CFI Financial Modeling &amp; Valuation Analyst (FMVA®), started October 2026</li>
+<li>CFI Accounting for Financial Analysts Specialization</li>
+</ul>
+<p class="meta">Up next</p>
+<ul>
+<li>CFI Investment Banking and Private Equity Specialization</li>
+<li>CFI AI Finance Professional (AIFP™) Certification</li>
+</ul>
+</div>
+<div class="card">
+<h3>Selected Training</h3>
+<ul>
+<li>HopperTax Academy: Tax Agent Certification</li>
+<li>New Horizons: Power BI Certificate</li>
+<li>Goldman Sachs: Internal Audit Job Simulation (Forage)</li>
+</ul>
+</div>
+</main>
 
-        <h2 class="section-title">Planned Projects</h2>
-
-        <div class="grid">
-            <div class="card planned">
-                <div class="card-content">
-                    <span class="status planned">Planned</span><br>
-                    <span class="tag">Excel</span>
-                    <span class="tag">Financial Modelling</span>
-                    <h3 class="card-title">3-Statement Financial Model</h3>
-                    <p>An integrated income statement, balance sheet and cash flow model with forecasting. To be built alongside my financial modelling studies.</p>
-                </div>
-            </div>
-
-            <div class="card planned">
-                <div class="card-content">
-                    <span class="status planned">Planned</span><br>
-                    <span class="tag">Excel</span>
-                    <span class="tag">Power BI</span>
-                    <h3 class="card-title">Budget vs Actual Variance Dashboard</h3>
-                    <p>A dashboard showing favourable and adverse variances against budget, with short written explanations of what drove each difference.</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="two-col">
-            <div class="panel">
-                <h3>Skills and Tools</h3>
-                <ul>
-                    <li>Excel: pivot tables, consolidation, dashboards</li>
-                    <li>Power BI (training), SQL (fundamentals), Python (basic)</li>
-                    <li>Tally Prime, QuickBooks, Sage</li>
-                    <li>General ledger, bank reconciliation, trial balance consolidation</li>
-                </ul>
-            </div>
-
-            <div class="panel">
-                <h3>Currently Learning</h3>
-                <ul>
-                    <li>Advanced Excel (formulas, lookups, charts)</li>
-                    <li>Financial modelling (FMVA, starting after year-end)</li>
-                    <li>SQL fundamentals</li>
-                    <li>Variance analysis and forecasting</li>
-                </ul>
-                <p class="note">Updated as I learn.</p>
-            </div>
-        </div>
-
-    </div>
-
-    <footer>
-        <p>&copy; 2026 Gabriella Brown</p>
-    </footer>
-
+<footer>© 2026 Gabriella Brown</footer>
 </body>
 </html>
+
